@@ -1,0 +1,290 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 24px;
+  background-color: #222;
+}
+
+.nav__logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav__menu {
+  display: flex;
+  gap: 20px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav__link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav__link:hover {
+  text-decoration: underline;
+}
+
+.Controlplay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 16px;
+
+}
+.boton{
+  gap: 16px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(0, 245, 12);
+}
+
+.boton:hover {
+cursor: pointer;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 16px;
+}
+
+
+
+.gallery__item:hover {
+  cursor: pointer;
+}
+
+.podria {
+  text-align: center;
+}
+
+
+.datos {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px; 
+  border: 6px #222;
+  
+}
+
+
+.Nombre {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-radius: 6px;
+}
+
+
+.numero {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+
+input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.deja {
+  text-align: center;
+  color: rgb(228, 19, 19);
+}
+
+.enviar {
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+
+.section-header {
+  display: flex;
+  align-items: center;     
+  gap: 12px;
+
+  margin-bottom: 16px;
+}
+
+.section-header__icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.section-header__title {
+  margin: 0;
+  font-size: 20px;
+  text-align: justify;    
+}
+
+
+.tareas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      
+  gap: 12px;                
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list__item {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+
+  text-align: center;
+  background-color: #f2f2f2;
+  border-radius: 6px;
+}
+
+
+.testimonio {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  max-width: 600px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.foto {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.contenido-testimonio {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.texto-testimonio {
+  margin: 0;
+  font-size: 14px;
+  text-align: justify;
+}
+
+.nombre-persona {
+  font-size: 13px;
+  font-weight: bold;
+  color: #555;
+}
+
+
+.pie {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+
+  padding: 24px;
+  background-color: #222;
+  color: #fff;
+}
+
+.columna {
+  flex: 1; /* todas las columnas iguales */
+}
+
+.titulopie {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.seccion-precios {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+
+  padding: 40px;
+  background-color: #f5f5f5;
+}
+
+.tarjeta-precio {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  width: 260px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.nombre-producto {
+  margin: 0;
+  font-size: 18px;
+}
+
+.precio {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6be20a;
+}
+
+.descripcion {
+  font-size: 14px;
+  color: #555;
+}
+
+.boton-comprar {
+  margin-top: auto; 
+  padding: 10px;
+  background-color: #465a6e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.boton-comprar:hover {
+  background-color: #234e82;
+}
+.barra-lateral {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #1f2933;
+  padding: 20px;
+  position: absolute;
+}
+
+.menu-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item-menu {
+  padding: 10px;
+  background-color: #2d3748;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+
+  text-align: justify;
+}
+
+.item-menu:hover {
+  background-color: #4a5568;
+}

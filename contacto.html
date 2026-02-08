@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="Styleshet.css">
+<div class="section-header">
+  <span class="section-header__icon">📌</span>
+  <h2 class="section-header__title">Información de contacto</h2>
+</div>
+
+
+
+</head>
+<body>
+    <form class="datos">
+    <div class="Nombre">
+    <label for="name" class="form__label">Nombre</label>
+    <input
+      type="text" id="name" placeholder="Ingresa tu nombre"
+      required>
+    
+    
+    <div>
+        <div class="numero">
+    <label for="numero" >Numero telefonico</label>
+    <input
+      type="tel" id="num" placeholder="Ingresa tu numero tefonico"pattern="[0-9]*"
+        inputmode="numeric"
+      required>
+      </div>
+    </form>
+    
+    <button class="enviar">enviar</button>
+</body>
+</html>
